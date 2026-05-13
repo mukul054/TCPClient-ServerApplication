@@ -1,0 +1,14 @@
+C:\Users\mukul\OneDrive\Desktop\TCPClient-ServerApplication\TCPClient\bin\Debug\net10.0\TCPClient.exe
+C:\Users\mukul\OneDrive\Desktop\TCPClient-ServerApplication\TCPClient\bin\Debug\net10.0\TCPClient.deps.json
+C:\Users\mukul\OneDrive\Desktop\TCPClient-ServerApplication\TCPClient\bin\Debug\net10.0\TCPClient.runtimeconfig.json
+C:\Users\mukul\OneDrive\Desktop\TCPClient-ServerApplication\TCPClient\bin\Debug\net10.0\TCPClient.dll
+C:\Users\mukul\OneDrive\Desktop\TCPClient-ServerApplication\TCPClient\bin\Debug\net10.0\TCPClient.pdb
+C:\Users\mukul\OneDrive\Desktop\TCPClient-ServerApplication\TCPClient\obj\Debug\net10.0\TCPClient.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mukul\OneDrive\Desktop\TCPClient-ServerApplication\TCPClient\obj\Debug\net10.0\TCPClient.AssemblyInfoInputs.cache
+C:\Users\mukul\OneDrive\Desktop\TCPClient-ServerApplication\TCPClient\obj\Debug\net10.0\TCPClient.AssemblyInfo.cs
+C:\Users\mukul\OneDrive\Desktop\TCPClient-ServerApplication\TCPClient\obj\Debug\net10.0\TCPClient.csproj.CoreCompileInputs.cache
+C:\Users\mukul\OneDrive\Desktop\TCPClient-ServerApplication\TCPClient\obj\Debug\net10.0\TCPClient.dll
+C:\Users\mukul\OneDrive\Desktop\TCPClient-ServerApplication\TCPClient\obj\Debug\net10.0\refint\TCPClient.dll
+C:\Users\mukul\OneDrive\Desktop\TCPClient-ServerApplication\TCPClient\obj\Debug\net10.0\TCPClient.pdb
+C:\Users\mukul\OneDrive\Desktop\TCPClient-ServerApplication\TCPClient\obj\Debug\net10.0\TCPClient.genruntimeconfig.cache
+C:\Users\mukul\OneDrive\Desktop\TCPClient-ServerApplication\TCPClient\obj\Debug\net10.0\ref\TCPClient.dll

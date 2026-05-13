@@ -1,0 +1,14 @@
+C:\Users\mukul\OneDrive\Desktop\TCPClient-ServerApplication\TCPServer\bin\Debug\net10.0\TCPServer.exe
+C:\Users\mukul\OneDrive\Desktop\TCPClient-ServerApplication\TCPServer\bin\Debug\net10.0\TCPServer.deps.json
+C:\Users\mukul\OneDrive\Desktop\TCPClient-ServerApplication\TCPServer\bin\Debug\net10.0\TCPServer.runtimeconfig.json
+C:\Users\mukul\OneDrive\Desktop\TCPClient-ServerApplication\TCPServer\bin\Debug\net10.0\TCPServer.dll
+C:\Users\mukul\OneDrive\Desktop\TCPClient-ServerApplication\TCPServer\bin\Debug\net10.0\TCPServer.pdb
+C:\Users\mukul\OneDrive\Desktop\TCPClient-ServerApplication\TCPServer\obj\Debug\net10.0\TCPServer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mukul\OneDrive\Desktop\TCPClient-ServerApplication\TCPServer\obj\Debug\net10.0\TCPServer.AssemblyInfoInputs.cache
+C:\Users\mukul\OneDrive\Desktop\TCPClient-ServerApplication\TCPServer\obj\Debug\net10.0\TCPServer.AssemblyInfo.cs
+C:\Users\mukul\OneDrive\Desktop\TCPClient-ServerApplication\TCPServer\obj\Debug\net10.0\TCPServer.csproj.CoreCompileInputs.cache
+C:\Users\mukul\OneDrive\Desktop\TCPClient-ServerApplication\TCPServer\obj\Debug\net10.0\TCPServer.dll
+C:\Users\mukul\OneDrive\Desktop\TCPClient-ServerApplication\TCPServer\obj\Debug\net10.0\refint\TCPServer.dll
+C:\Users\mukul\OneDrive\Desktop\TCPClient-ServerApplication\TCPServer\obj\Debug\net10.0\TCPServer.pdb
+C:\Users\mukul\OneDrive\Desktop\TCPClient-ServerApplication\TCPServer\obj\Debug\net10.0\TCPServer.genruntimeconfig.cache
+C:\Users\mukul\OneDrive\Desktop\TCPClient-ServerApplication\TCPServer\obj\Debug\net10.0\ref\TCPServer.dll
